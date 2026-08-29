@@ -1,5 +1,5 @@
 # 💫 About Me:
-An aspring ml/ai engineer i know python, js , html, css, pytorch, deep learning, numpy, matplotlib, pandas, 
+Software Engineering Student | Aspiring AI/ML Engineer | Building deep learning & data pipelines with Python & PyTorch
 
 
 ## 🌐 Socials:
